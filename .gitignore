@@ -1,0 +1,13 @@
+# Ignore compiled Java classes and build output
+out/
+*.class
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+Thumbs.db
+*.log
